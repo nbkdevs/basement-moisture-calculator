@@ -23,3 +23,4 @@
 ## Pending Review
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/sump-pump-capacity-calculator/ — Pending Review. Homepage and support set to site homepage.
 - **Product Hunt** — https://www.producthunt.com/products/basement-moisture-dehumidifier-tool — Pending Review. Scheduled for Dec 31, 2026 at 1:01 PM PKT.
+- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/abmekjfomdephdncaeeipkchhopkhjkj — Pending Review. Privacy link to /privacy/; public URL works after approval
