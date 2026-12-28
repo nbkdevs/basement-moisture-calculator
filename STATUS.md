@@ -6,6 +6,7 @@
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Newly live
+- **Peerlist** — https://peerlist.io/nbkdevs/project/basement-moisture--dehumidifier-calculator — Live -> https://waterdamagetowson.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.basement-flood-recovery -> https://waterdamagetowson.com/service/flood-cleanup/
 
 ## Auto-mirrors (site link verified)
@@ -21,3 +22,4 @@
 
 ## Pending Review
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/sump-pump-capacity-calculator/ — Pending Review. Homepage and support set to site homepage.
+- **Product Hunt** — https://www.producthunt.com/products/basement-moisture-dehumidifier-tool — Pending Review. Scheduled for Dec 31, 2026 at 1:01 PM PKT.
