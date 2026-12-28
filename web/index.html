@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basement Moisture &amp; Dehumidifier Calculator</title>
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent:#0f766e;--accent-soft:#e4f3f1;--ink:#162c38}</style>
+</head>
+<body>
+<header class="top"><div class="logo">BM</div><div><h1>Basement Moisture &amp; Dehumidifier Calculator</h1><div class="sub">Dew point · grains per pound · condensation risk · dehumidifier size</div></div></header>
+<main>
+  <section class="card">
+    <h2>Basement conditions</h2>
+    <p class="hint">Read temperature and humidity from a hygrometer placed in the basement, away from vents.</p>
+    <div class="grid2">
+      <label class="field">Basement floor area (sq ft)<input id="area" type="number" value="850" min="1" max="25000" step="10"></label>
+      <label class="field">Ceiling height (ft)<input id="ceil" type="number" value="7.5" min="1" max="30" step="0.5"></label>
+      <label class="field">Temperature (°F)<input id="temp" type="number" value="64" min="35" max="105"></label>
+      <label class="field">Current humidity (%)<input id="rh" type="number" value="74" min="10" max="100"></label>
+      <label class="field">Target humidity (%)<input id="target" type="number" value="48" min="30" max="65"></label>
+      <label class="field">Condition
+        <select id="cond">
+          <option value="moderate">Moderately damp · musty in humid weather</option>
+          <option value="very_damp" selected>Very damp · condensation on pipes or walls</option>
+          <option value="wet">Wet · visible wall seepage or wet floor edges</option>
+          <option value="standing">Active seepage / drying after a flood</option>
+        </select>
+      </label>
+    </div>
+    <label class="check"><input type="checkbox" id="vent"> Foundation / crawl space vents are open</label>
+  </section>
+  <section class="card" id="results" aria-live="polite"></section>
+</main>
+<footer>Basement moisture help: <a href="https://waterdamagetowson.com/">water damage restoration Towson</a>. Informational estimate only; not a substitute for an on-site professional inspection.</footer>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

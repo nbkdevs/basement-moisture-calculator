@@ -4,6 +4,10 @@ Compute basement air volume, dew point (°F), specific humidity in grains per po
 
 Built for Maryland homeowners planning [water damage restoration Towson](https://waterdamagetowson.com/).
 
+## Try it in your browser
+
+Open `web/index.html` in any browser. No install and no sign-up; everything runs locally. Enter basement size, ceiling height, temperature, humidity and dampness to see dew point, grains per pound, condensation risk, dehumidifier size and unit tier, and energy estimate. It uses the same calculation logic as the npm and PyPI packages (`web/calc.js`).
+
 ## Psychrometric & Sizing Basis
 - **Dew point**: Magnus-Tetens approximation from ambient temperature and relative humidity.
 - **Specific humidity (GPP)**: Standard psychrometric conversion at sea-level pressure (14.696 psia) to quantify absolute moisture load.
