@@ -1,20 +1,29 @@
 {
   "name": "basement-moisture-calculator",
   "version": "1.0.0",
-  "description": "Calculate basement dew point, grains per pound (GPP), and recommended AHAM dehumidifier capacity in pints per day.",
+  "description": "Calculate basement dew point, grains per pound (GPP), condensation risk, and recommended AHAM dehumidifier capacity in pints per day.",
   "type": "module",
   "main": "src/index.js",
+  "types": "types/index.d.ts",
   "bin": {
     "basement-moisture-calculator": "bin/cli.js"
   },
+  "files": [
+    "src",
+    "bin",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node --test test/index.test.js"
   },
   "keywords": [
     "basement",
     "dehumidifier",
-    "moisture",
     "dew-point",
+    "moisture",
+    "water-damage",
     "psychrometrics"
   ],
   "author": "nbkdevs",
@@ -22,6 +31,10 @@
   "homepage": "https://waterdamagetowson.com/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nbkdevs/basement-moisture-calculator.git"
+    "url": "https://github.com/nbkdevs/basement-moisture-calculator.git",
+    "directory": "packages/npm"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
