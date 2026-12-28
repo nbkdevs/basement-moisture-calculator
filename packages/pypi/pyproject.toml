@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "basement-moisture-calculator"
+version = "1.0.0"
+description = "Calculate basement dew point, grains per pound (GPP), and recommended dehumidifier capacity."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "nbkdevs" }]
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://waterdamagetowson.com/"
+Repository = "https://github.com/nbkdevs/basement-moisture-calculator"
+
+[project.scripts]
+basement-moisture-calculator = "basement_moisture_calculator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
