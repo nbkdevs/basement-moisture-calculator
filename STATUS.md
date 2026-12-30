@@ -14,6 +14,11 @@
 - **PyPI** — https://pypi.org/project/basement-moisture-calculator/ — Live -> https://waterdamagetowson.com/
 - **Peerlist** — https://peerlist.io/nbkdevs/project/basement-moisture--dehumidifier-calculator — Live -> https://waterdamagetowson.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.basement-flood-recovery -> https://waterdamagetowson.com/service/flood-cleanup/
+- **SourceForge** — https://sourceforge.net/projects/masonry-drying-tracker/ — Live -> https://waterdamagetowson.com/service/structural-drying/
+- **GitLab** — https://gitlab.com/nbkdevs/basement-moisture-calculator — Live -> https://waterdamagetowson.com/
+- **Bitbucket** — https://bitbucket.org/nbkdevs/sump-pump-calculator — Live -> https://waterdamagetowson.com/
+- **Codeberg** — https://codeberg.org/nbkdevs/basement-flood-recovery — Live -> https://waterdamagetowson.com/service/flood-cleanup/
+- **Packagist** — https://packagist.org/packages/towsonrestoration/masonry-drying-tracker — Live -> https://waterdamagetowson.com/service/structural-drying/
 
 ## Auto-mirrors (site link verified)
 - **docs.rs** — https://docs.rs/crate/basement-flood-recovery/latest -> https://waterdamagetowson.com/service/flood-cleanup/
@@ -30,6 +35,7 @@
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/sump-pump-capacity-calculator/ — Pending Review. Homepage and support set to site homepage.
 - **Product Hunt** — https://www.producthunt.com/products/basement-moisture-dehumidifier-tool — Pending Review. Scheduled for Dec 31, 2026 at 1:01 PM PKT.
 - **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/abmekjfomdephdncaeeipkchhopkhjkj — Pending Review. Privacy link to /privacy/; public URL works after approval
+- **Amazon Appstore** — Basement Sump Sizing — Pending Review (no ASIN assigned yet)
 
 ## Skipped
 - **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough
