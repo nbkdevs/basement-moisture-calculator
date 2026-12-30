@@ -1,11 +1,13 @@
 # waterdamagetowson.com — Release Status
 
 - Tracking Sheet: https://docs.google.com/spreadsheets/d/1aR90xxc9e-1Q6I8mrC7VaoJFq7aZW0TkN7E8vpSpi4U/edit
-- Live (8): npm, PyPI, crates.io, pub.dev, RubyGems, Docker Hub, Hugging Face Space, ClawHub
-- Remaining: GitHub (5 repos, queued for paced retries)
+- Live (9): GitHub, npm, PyPI, crates.io, pub.dev, RubyGems, Docker Hub, Hugging Face Space, ClawHub
+- Remaining: GitHub (3 repos, queued for paced retries: basement-flood-recovery, masonry-drying-tracker, frozen-pipe-prevention)
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Newly live
+- **GitHub** — https://github.com/nbkdevs/basement-moisture-calculator — Live -> https://waterdamagetowson.com/
+- **GitHub** — https://github.com/nbkdevs/sump-pump-calculator — Live -> https://waterdamagetowson.com/
 - **PyPI** — https://pypi.org/project/basement-moisture-calculator/ — Live -> https://waterdamagetowson.com/
 - **Peerlist** — https://peerlist.io/nbkdevs/project/basement-moisture--dehumidifier-calculator — Live -> https://waterdamagetowson.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.basement-flood-recovery -> https://waterdamagetowson.com/service/flood-cleanup/
